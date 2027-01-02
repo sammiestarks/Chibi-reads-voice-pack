@@ -1,0 +1,11 @@
+Chibi Reads voice pack 2: Biggie King, Sleak, Ife and Chi-Chi
+
+These voices are computer-generated. They were designed from written descriptions and are not recordings of any person.
+
+Speech model: Pocket TTS by Kyutai (https://huggingface.co/kyutai/pocket-tts), licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Full text in LICENSE.txt.
+ONNX conversion: KevinAHM (https://huggingface.co/KevinAHM/pocket-tts-onnx), packaged by the sherpa-onnx project
+(https://github.com/k2-fsa/sherpa-onnx).
+Changes made here: the voice encoder was left out and replaced by voices.onnx, which holds only the prepared voices above,
+so this pack cannot copy anyone else's voice.
+Voice design: Qwen3-TTS VoiceDesign by the Qwen team, Apache License 2.0 (https://github.com/QwenLM/Qwen3-TTS).
